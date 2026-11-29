@@ -10,7 +10,11 @@
   {"fieldname": "platform_token", "label": "Platform Token", "fieldtype": "Password"},
   {"fieldname": "connection_status", "label": "Connection Status", "fieldtype": "Data", "read_only": 1},
   {"fieldname": "last_connected", "label": "Last Connected", "fieldtype": "Datetime", "read_only": 1},
-  {"fieldname": "last_error", "label": "Last Error", "fieldtype": "Small Text", "read_only": 1}
+  {"fieldname": "last_error", "label": "Last Error", "fieldtype": "Small Text", "read_only": 1},
+  {"fieldname": "fulfilment_section", "label": "Supplier Orders", "fieldtype": "Section Break"},
+  {"fieldname": "auto_place_supplier_orders", "label": "Place CJ orders when a Sales Order is submitted", "fieldtype": "Check", "default": "0", "description": "Off by default. CJ orders are created unpaid and are never paid automatically."},
+  {"fieldname": "default_logistic_name", "label": "Default Logistics Method", "fieldtype": "Data", "description": "The logistics name exactly as CJ shows it, for example CJPacket Ordinary. Used for every order so placement stays predictable."},
+  {"fieldname": "from_country_code", "label": "Ship From Country Code", "fieldtype": "Data", "default": "CN", "description": "Two-letter code of the CJ warehouse country."}
  ],
  "permissions": [
   {"role": "System Manager", "read": 1, "write": 1}

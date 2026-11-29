@@ -1,0 +1,22 @@
+{
+ "doctype": "DocType",
+ "name": "ProDrop Product Map",
+ "module": "proDrop",
+ "autoname": "field:item_code",
+ "fields": [
+  {"fieldname": "item_code", "label": "ERPNext Item", "fieldtype": "Link", "options": "Item", "reqd": 1, "unique": 1, "in_list_view": 1},
+  {"fieldname": "cj_pid", "label": "CJ Product ID", "fieldtype": "Data", "reqd": 1},
+  {"fieldname": "cj_vid", "label": "CJ Variant ID", "fieldtype": "Data", "reqd": 1, "unique": 1, "in_list_view": 1},
+  {"fieldname": "variant_name", "label": "Variant Name", "fieldtype": "Data", "in_list_view": 1},
+  {"fieldname": "cj_sku", "label": "CJ SKU", "fieldtype": "Data"},
+  {"fieldname": "supplier_cost_usd", "label": "Supplier Cost (USD)", "fieldtype": "Currency", "options": "USD"},
+  {"fieldname": "weight_g", "label": "Weight (g)", "fieldtype": "Float", "default": 50, "description": "Used for freight quotes. CJ rejects a quote with zero weight."},
+  {"fieldname": "enabled", "label": "Available for supplier orders", "fieldtype": "Check", "default": "1"},
+  {"fieldname": "last_synced", "label": "Last Synced", "fieldtype": "Datetime", "read_only": 1},
+  {"fieldname": "notes", "label": "Notes", "fieldtype": "Small Text"}
+ ],
+ "permissions": [
+  {"role": "System Manager", "read": 1, "write": 1, "create": 1, "delete": 1}
+ ],
+ "custom": 0
+}
